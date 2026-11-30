@@ -1,10 +1,10 @@
 # Azure Foundations and Resource Management
 
----
-
 Resource Hierarchy • Management Groups • Subscriptions • Resource Groups • Azure Resource Manager • Management Plane and Data Plane • Regions • Availability Zones
 
 Azure's resource hierarchy is the starting point for many administration questions. Work out which scope the requirement applies to before choosing where to assign access, policy, or other controls.
+
+---
 
 ## Azure Resource Hierarchy
 **Documentation:**

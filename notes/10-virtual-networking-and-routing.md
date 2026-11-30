@@ -1,10 +1,10 @@
 # Virtual Networking and Routing
 
----
-
 Virtual Networks • Subnets • IP Addresses • Peering • Route Tables • User-Defined Routes • Network Connectivity
 
 Start with the traffic flow: which resources need to communicate, and what path should that traffic take? That will guide the address space, subnet layout, routing and connectivity choices.
+
+---
 
 ## Virtual Networks and Subnets
 **Documentation:**

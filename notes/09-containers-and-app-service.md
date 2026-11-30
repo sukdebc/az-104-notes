@@ -1,10 +1,10 @@
 # Containers and App Service
 
----
-
 Azure Container Registry • Container Instances • Container Apps • App Service • Scaling • Deployment Slots • Networking • TLS
 
 The main choice is how much of the hosting environment you want to manage. Containers give you control over the application package and runtime, while App Service provides a managed platform for web apps and APIs.
+
+---
 
 ## Azure Container Registry
 **Documentation:**

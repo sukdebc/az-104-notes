@@ -1,8 +1,10 @@
 # Decision Trees
 
----
+Governance • Identity • Storage • Compute • Networking • Monitoring • Backup • Service Selection
 
 Use these decision trees as a quick way to narrow down the service or setting in a scenario. Start with the requirement, then check the constraints that could rule an option out.
+
+---
 
 ## Governance Controls
 ```text

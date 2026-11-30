@@ -1,10 +1,12 @@
 # Exam Patterns
 
----
+Scenario Analysis • Configuration Details • Service Limits • Prerequisites • Common Exam Traps • Troubleshooting
 
 AZ-104 scenarios often combine topics. Use the [Decision Trees](14-decision-trees.md) to narrow down the service, then check the relevant topic note for configuration details.
 
 The study guide sets out the main exam areas, but questions can draw on related Azure features too. For each service, understand the settings it needs, its limits and what happens when a dependency fails.
+
+---
 
 ## Common Exam Traps
 

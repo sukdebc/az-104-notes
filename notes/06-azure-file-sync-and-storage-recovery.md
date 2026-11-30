@@ -1,13 +1,13 @@
 # Azure File Sync and Storage Recovery
 
----
-
 Azure File Sync • Cloud Tiering • Storage Account Recovery • File Server Migration
 
 Azure File Sync connects Windows file servers to an Azure file share. Storage account recovery is a separate task. First identify whether the scenario is about keeping files in sync, reducing local storage, moving a file server, or recovering a deleted storage account.
 
 
 > **AZ-104 scope note:** Azure File Sync and cloud tiering are useful storage context, but they are not explicit AZ-104 skills-measured objectives. Prioritise the in-scope Azure Files shares, snapshots, soft delete and storage recovery topics elsewhere in this repository.
+
+---
 
 ## Azure File Sync
 

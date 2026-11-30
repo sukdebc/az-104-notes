@@ -1,10 +1,10 @@
 # Virtual Machines and Scale Sets
 
----
-
 Virtual Machines • VM Sizes • Managed Disks • Encryption at Host • Availability Sets • Availability Zones • VM Scale Sets • VM Moves
 
 Use Azure VMs when a workload needs control of the operating system or software stack. From there, work through VM size, disks, availability, scaling and how much platform management you want Azure to handle.
+
+---
 
 ## Create and Configure Virtual Machines
 **Documentation:**
@@ -412,4 +412,3 @@ For disks, choose based on **latency, IOPS, throughput, capacity, and cost**, no
 For availability, decide what failure must be tolerated. Availability sets isolate VM instances from some hardware and maintenance failures. Availability zones provide stronger datacentre-level isolation within a region.
 
 For a stateless application tier, VM Scale Sets with multiple instances and autoscale are usually a better fit than manually managing individual VMs.
-

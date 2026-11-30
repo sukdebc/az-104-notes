@@ -1,10 +1,10 @@
 # Storage Accounts and Access
 
----
-
 Storage Accounts • Performance • Redundancy • Encryption • Access Keys • SAS • Stored Access Policies • Identity-Based Access • Network Access • Storage Tools
 
 Choose the storage account configuration around the workload. The decisions usually come down to performance, redundancy, security, network access and cost.
+
+---
 
 ## Storage Accounts
 **Documentation:**

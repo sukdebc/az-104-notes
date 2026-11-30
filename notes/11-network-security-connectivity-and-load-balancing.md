@@ -1,10 +1,10 @@
 # Network Security, Connectivity and Load Balancing
 
----
-
 NSGs • ASGs • Azure Bastion • Azure Load Balancer • Application Gateway • Azure DNS • VPN Gateway • ExpressRoute • Network Security Decisions
 
 Break the scenario into three questions: **who can connect, how they connect, and how traffic is distributed**. NSGs filter network traffic, Bastion provides secure administrative access, and load-balancing services distribute application traffic.
+
+---
 
 ## Network Security Groups
 **Documentation:**

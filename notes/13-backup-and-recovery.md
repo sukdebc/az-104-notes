@@ -1,10 +1,10 @@
 # Backup and Recovery
 
----
-
 Azure Backup • Recovery Services Vault • Backup Vault • VM Backup • Restore • Soft Delete • Azure Site Recovery • RTO • RPO
 
 Backup and disaster recovery are related, but they are not interchangeable. **Backup gives you recovery points for data or workloads; disaster recovery gets the service running again after a major failure.** Start with the recovery requirement before choosing the service.
+
+---
 
 ## Azure Backup
 **Documentation:**

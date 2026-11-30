@@ -1,10 +1,10 @@
 # Identity and Access
 
----
-
 Microsoft Entra ID • Users and Groups • Group Types and Nesting • Role-Assignable Groups • Group-Based Licensing • Custom Security Attributes • Deleting and Restoring • Guest Users • Licences • SSPR • Azure RBAC • Role Assignments • Managed Identities
 
 Start with the identity and the task: who needs access, what do they need to do, and where should that permission apply? Keep Microsoft Entra directory roles separate from Azure RBAC roles; they control different things.
+
+---
 
 ## Microsoft Entra Users, Groups, and Licences
 **Documentation:**

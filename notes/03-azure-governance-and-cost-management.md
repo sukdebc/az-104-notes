@@ -1,12 +1,12 @@
 # Azure Governance and Cost Management
 
----
-
 Azure Policy • Resource Locks • Tags • Governance Scope • Cost Management • Budgets • Azure Advisor
 
 These controls build on the Azure resource hierarchy. The first question is what you need to achieve: grant access, enforce a configuration, prevent a management action, organise resources, or keep track of spending.
 
 For the resource hierarchy and subscription boundaries, see [Azure Foundations and Resource Management](01-azure-foundations-and-resource-management.md#azure-resource-hierarchy).
+
+---
 
 ## Governance Controls
 | Requirement | Azure control | Why |

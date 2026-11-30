@@ -1,10 +1,10 @@
 # Azure Monitor and Alerts
 
----
-
 Azure Monitor • Metrics • Logs • Log Analytics • Diagnostic Settings • Alerts • Action Groups • Insights • Application Insights
 
 Azure Monitor brings together the telemetry used to understand Azure resources and applications. Keep **metrics, logs, activity data and alerts** separate: each answers a different question, and alerts turn selected conditions into an operational response.
+
+---
 
 ## Azure Monitor
 **Documentation:**

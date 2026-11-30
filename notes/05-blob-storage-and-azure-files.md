@@ -1,8 +1,10 @@
 # Blob Storage and Azure Files
 
----
-
 Blob Storage • Access Tiers • Lifecycle Management • Versioning • Soft Delete • Point-in-Time Restore • Azure Files • Snapshots • Blob vs Files
+
+
+
+---
 
 ## Blob Storage
 **Documentation:**

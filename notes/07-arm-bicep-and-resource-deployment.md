@@ -1,10 +1,10 @@
 # ARM, Bicep and Resource Deployment
 
----
-
 ARM Templates • Bicep • Parameters • Variables • Resources • Dependencies • Modules • Deployment Scope • What-If • Template Conversion
 
 ARM templates and Bicep let you define infrastructure so it can be deployed consistently. For new work, Bicep is usually easier to read and maintain while still deploying through ARM.
+
+---
 
 ## ARM Templates and Bicep
 **Documentation:**
